@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgSage" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#28644E" />
+      <stop offset="100%" stop-color="#387D64" />
+    </linearGradient>
+  </defs>
+
+  <!-- Fresh eucalyptus-sage app icon tile -->
+  <rect x="0" y="0" width="512" height="512" rx="116" fill="url(#bgSage)" />
+
+  <!-- Continuous graceful handwritten W: compact short left, extended sweeping right tail filling upper-right space -->
+  <path
+    d="M 100 326
+       C 108 302, 126 304, 136 330
+       C 148 364, 158 404, 176 408
+       C 194 412, 214 360, 234 324
+       C 248 298, 266 302, 276 332
+       C 290 374, 304 412, 332 416
+       C 368 422, 412 346, 444 218
+       C 454 178, 458 144, 456 122
+       C 455 112, 444 110, 439 120
+       C 424 156, 414 202, 396 254
+       C 374 316, 352 372, 328 370
+       C 312 368, 302 334, 290 302
+       C 276 268, 244 264, 222 300
+       C 200 336, 184 378, 174 376
+       C 164 374, 156 340, 146 312
+       C 134 282, 108 280, 96 310
+       C 92 320, 96 332, 100 326 Z"
+    fill="#FAFBF9"
+  />
+
+  <!-- Minimalist tilted geometric nib + integrated T crown (exact v1 Concept A proportions with clean margins) -->
+  <g transform="translate(174, 278) rotate(-22)">
+    <!-- Solid clean nib silhouette -->
+    <path
+      d="M 0 0
+         L -46 -80
+         C -66 -116, -66 -146, -50 -174
+         L 50 -174
+         C 66 -146, 66 -116, 46 -80
+         Z"
+      fill="#FAFBF9"
+    />
+    <!-- Negative-space slit + breather hole -->
+    <path
+      d="M -6 -108 L 6 -108 L 4 0 L -4 0 Z"
+      fill="#2D6E56"
+    />
+    <circle cx="0" cy="-112" r="11" fill="#2D6E56" />
+    <!-- Sleek integrated T crown directly above the nib -->
+    <rect x="-72" y="-208" width="144" height="24" rx="12" fill="#FAFBF9" />
+  </g>
+</svg>

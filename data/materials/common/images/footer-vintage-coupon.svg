@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240">
+  <rect x="24" y="24" width="852" height="192" rx="10" fill="#FFFDF8" stroke="#2C2A27" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <text x="450" y="76" text-anchor="middle" font-family="monospace" font-size="13" letter-spacing="4" fill="#9E2A2B">— END OF THIS ISSUE —</text>
+  <g transform="translate(150, 108)">
+    <rect x="0" y="0" width="170" height="58" rx="6" fill="#F4EFE6" stroke="#2C2A27" stroke-width="1.2"/>
+    <text x="85" y="35" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#2C2A27">♡ 点赞支持</text>
+  </g>
+  <g transform="translate(365, 108)">
+    <rect x="0" y="0" width="170" height="58" rx="6" fill="#2C2A27"/>
+    <text x="85" y="35" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#FFFDF8">✦ 设为在看</text>
+  </g>
+  <g transform="translate(580, 108)">
+    <rect x="0" y="0" width="170" height="58" rx="6" fill="#F4EFE6" stroke="#2C2A27" stroke-width="1.2"/>
+    <text x="85" y="35" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#2C2A27">↗ 分享好友</text>
+  </g>
+</svg>

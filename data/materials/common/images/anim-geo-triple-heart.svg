@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 52" width="320" height="52">
+  <rect x="4" y="6" width="312" height="40" rx="20" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.2"/>
+  <circle cx="52" cy="26" r="5" fill="#0F766E">
+    <animate attributeName="r" values="4;6.5;4" dur="1.5s" begin="0s" repeatCount="indefinite"/>
+  </circle>
+  <text x="88" y="31" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#0F766E">点赞</text>
+  <circle cx="136" cy="26" r="5" fill="#0F766E">
+    <animate attributeName="r" values="4;6.5;4" dur="1.5s" begin="0.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="172" y="31" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#0F766E">在看</text>
+  <circle cx="220" cy="26" r="5" fill="#F59E0B">
+    <animate attributeName="r" values="4;6.5;4" dur="1.5s" begin="1s" repeatCount="indefinite"/>
+  </circle>
+  <text x="256" y="31" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#0F766E">转发</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" width="360" height="120">
+  <text x="166" y="74" text-anchor="middle" font-family="serif" font-size="60" font-weight="700" letter-spacing="18" fill="#1F1B18">随笔</text>
+  <rect x="268" y="28" width="30" height="30" rx="3" fill="#9E2A2B"/>
+  <text x="283" y="49" text-anchor="middle" font-family="serif" font-size="17" font-weight="700" fill="#FAF6EE">记</text>
+  <text x="166" y="102" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-style="italic" letter-spacing="5" fill="#8C5E34">Quiet Essay</text>
+</svg>

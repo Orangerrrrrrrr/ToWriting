@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 383" width="900" height="383">
+  <rect width="900" height="383" fill="#F5F3EE"/>
+  <rect x="0" y="0" width="24" height="383" fill="#0F766E"/>
+  <circle cx="776" cy="112" r="92" fill="#F59E0B" opacity="0.88"/>
+  <path d="M620 383 L780 180 L900 383 Z" fill="#18181B" opacity="0.9"/>
+  <rect x="610" y="48" width="84" height="84" fill="none" stroke="#0F766E" stroke-width="4"/>
+  <circle cx="652" cy="90" r="14" fill="#0F766E"/>
+  <line x1="64" y1="322" x2="500" y2="322" stroke="#18181B" stroke-width="2"/>
+  <text x="64" y="72" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="4" fill="#0F766E">PERSPECTIVE · 2026</text>
+</svg>

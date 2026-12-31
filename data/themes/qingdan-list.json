@@ -1,0 +1,63 @@
+{
+  "id": "qingdan-list",
+  "name": "清单 · 速读",
+  "englishName": "Field Checklist",
+  "description": "品牌鼠尾草绿工具书风，大号分栏章号、卡片列表与柔和强调框，扫读效率高",
+  "scenes": "效率清单、书单片单、操作步骤、年度复盘",
+  "schemaVersion": 2,
+  "density": "editorial",
+  "palette": {
+    "primary": "#2D6E56",
+    "primarySoft": "#ECF4F0",
+    "primaryBorder": "#B8D5C9",
+    "accent": "#4A7C67",
+    "accentSoft": "#F1F7F4",
+    "accentText": "#1F513F",
+    "title": "#1A2420",
+    "body": "#000000",
+    "muted": "#64736C",
+    "divider": "#DCE6E1",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F5F8F6",
+    "underlineCss": "border-bottom:2px solid #8CB8A5;color:#1F513F;font-weight:600;"
+  },
+  "typography": {
+    "bodyFont": "-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif",
+    "headingFont": "-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif",
+    "monoFont": "'SF Mono',Consolas,Monaco,monospace",
+    "bodySize": 14.5,
+    "headingSize": 17.5,
+    "subHeadingSize": 15,
+    "lineHeight": 1.85,
+    "letterSpacing": 0.4,
+    "paragraphSpacing": 16,
+    "sectionPaddingX": 0,
+    "maxWidth": 677
+  },
+  "shape": {
+    "radius": 8,
+    "borderWidth": 1,
+    "borderColor": "#CFE0D8"
+  },
+  "defaults": {
+    "showCover": true,
+    "showHeaderImage": true,
+    "showFooterImage": true,
+    "showIntroQuote": true,
+    "showToc": true,
+    "showSignature": true,
+    "showImageCaption": true
+  },
+  "variants": {
+    "cover": "editorial_bar",
+    "chapterHeading": "number_split",
+    "subHeading": "dot_prefix",
+    "quoteCard": "dashed_box",
+    "conflictCallout": "amber_box",
+    "blockquote": "boxed",
+    "list": "number_pill",
+    "divider": "diamond_rule",
+    "signature": "card"
+  },
+  "updatedAt": "2026-12-30T06:17:32.655Z"
+}

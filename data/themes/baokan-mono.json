@@ -1,0 +1,63 @@
+{
+  "id": "baokan-mono",
+  "name": "黑白 · 报刊",
+  "englishName": "Mono Broadsheet",
+  "description": "纯粹黑白灰报刊头版风，粗黑通栏报头、栏号横线章节与双实线金句框，高级耐看",
+  "scenes": "深度评论、时代观察、严肃写作、长篇纪实",
+  "schemaVersion": 2,
+  "density": "editorial",
+  "palette": {
+    "primary": "#18181B",
+    "primarySoft": "#F4F4F5",
+    "primaryBorder": "#D4D4D8",
+    "accent": "#3F3F46",
+    "accentSoft": "#F4F4F5",
+    "accentText": "#18181B",
+    "title": "#09090B",
+    "body": "#000000",
+    "muted": "#71717A",
+    "divider": "#D4D4D8",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F8F8F8",
+    "underlineCss": "border-bottom:2px solid #18181B;color:#09090B;font-weight:600;"
+  },
+  "typography": {
+    "bodyFont": "-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif",
+    "headingFont": "'Noto Serif SC','Songti SC','STSong',Georgia,serif",
+    "monoFont": "'SF Mono',Consolas,Monaco,monospace",
+    "bodySize": 15,
+    "headingSize": 18.5,
+    "subHeadingSize": 15.5,
+    "lineHeight": 1.9,
+    "letterSpacing": 0.4,
+    "paragraphSpacing": 18,
+    "sectionPaddingX": 0,
+    "maxWidth": 677
+  },
+  "shape": {
+    "radius": 2,
+    "borderWidth": 1,
+    "borderColor": "#D4D4D8"
+  },
+  "defaults": {
+    "showCover": true,
+    "showHeaderImage": true,
+    "showFooterImage": true,
+    "showIntroQuote": true,
+    "showToc": true,
+    "showSignature": true,
+    "showImageCaption": true
+  },
+  "variants": {
+    "cover": "masthead",
+    "chapterHeading": "broadsheet_rule",
+    "subHeading": "underline",
+    "quoteCard": "double_rule",
+    "conflictCallout": "amber_box",
+    "blockquote": "left_line",
+    "list": "clean_number",
+    "divider": "hairline",
+    "signature": "receipt"
+  },
+  "updatedAt": "2026-12-30T06:17:32.663Z"
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 383" width="900" height="383">
+  <rect width="900" height="383" fill="#18181B"/>
+  <rect x="44" y="54" width="812" height="275" rx="6" fill="#232327" stroke="#3F3F46" stroke-width="1"/>
+  <g fill="#E4E4E7" opacity="0.22">
+    <rect x="30" y="16" width="26" height="18" rx="3"/><rect x="92" y="16" width="26" height="18" rx="3"/>
+    <rect x="154" y="16" width="26" height="18" rx="3"/><rect x="216" y="16" width="26" height="18" rx="3"/>
+    <rect x="278" y="16" width="26" height="18" rx="3"/><rect x="340" y="16" width="26" height="18" rx="3"/>
+    <rect x="402" y="16" width="26" height="18" rx="3"/><rect x="464" y="16" width="26" height="18" rx="3"/>
+    <rect x="526" y="16" width="26" height="18" rx="3"/><rect x="588" y="16" width="26" height="18" rx="3"/>
+    <rect x="650" y="16" width="26" height="18" rx="3"/><rect x="712" y="16" width="26" height="18" rx="3"/>
+    <rect x="774" y="16" width="26" height="18" rx="3"/><rect x="836" y="16" width="26" height="18" rx="3"/>
+    <rect x="30" y="349" width="26" height="18" rx="3"/><rect x="92" y="349" width="26" height="18" rx="3"/>
+    <rect x="154" y="349" width="26" height="18" rx="3"/><rect x="216" y="349" width="26" height="18" rx="3"/>
+    <rect x="278" y="349" width="26" height="18" rx="3"/><rect x="340" y="349" width="26" height="18" rx="3"/>
+    <rect x="402" y="349" width="26" height="18" rx="3"/><rect x="464" y="349" width="26" height="18" rx="3"/>
+    <rect x="526" y="349" width="26" height="18" rx="3"/><rect x="588" y="349" width="26" height="18" rx="3"/>
+    <rect x="650" y="349" width="26" height="18" rx="3"/><rect x="712" y="349" width="26" height="18" rx="3"/>
+    <rect x="774" y="349" width="26" height="18" rx="3"/><rect x="836" y="349" width="26" height="18" rx="3"/>
+  </g>
+  <text x="64" y="84" font-family="monospace" font-size="11" letter-spacing="2" fill="#F59E0B">KODAK · 400TX · 24A</text>
+  <circle cx="826" cy="80" r="5" fill="#EF4444"/>
+  <text x="812" y="84" text-anchor="end" font-family="monospace" font-size="11" letter-spacing="1.5" fill="#A1A1AA">REC</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 126" width="420" height="126">
+  <rect x="34" y="18" width="352" height="74" rx="8" fill="#2C2A27"/>
+  <rect x="28" y="12" width="352" height="74" rx="8" fill="#FFFDF8" stroke="#2C2A27" stroke-width="2.5"/>
+  <text x="204" y="64" text-anchor="middle" font-family="sans-serif" font-size="44" font-weight="900" letter-spacing="8" fill="#9E2A2B">本期特辑</text>
+  <text x="204" y="112" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" letter-spacing="5" fill="#52525B">SPECIAL FEATURE · 2026</text>
+</svg>

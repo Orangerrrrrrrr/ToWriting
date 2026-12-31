@@ -1,0 +1,63 @@
+{
+  "id": "yetan-ink",
+  "name": "夜谈 · 微墨",
+  "englishName": "Quiet Essay",
+  "description": "微暖纸感文学刊物风，折页细框衬线封面、居中章节眉标、大引号金句卡与温和琥珀点缀",
+  "scenes": "夜谈思考、个人随笔、书影音观察、慢节奏复盘",
+  "schemaVersion": 2,
+  "density": "editorial",
+  "palette": {
+    "primary": "#8C5E34",
+    "primarySoft": "#FAF4EC",
+    "primaryBorder": "#E5D2BC",
+    "accent": "#A66E38",
+    "accentSoft": "#FDF7EE",
+    "accentText": "#784C24",
+    "title": "#1F1B18",
+    "body": "#000000",
+    "muted": "#7E746B",
+    "divider": "#E6DCD0",
+    "surface": "#FCF9F5",
+    "surfaceAlt": "#F5EFE6",
+    "underlineCss": "border-bottom:1.5px solid #C8A27A;color:#1F1B18;font-weight:600;"
+  },
+  "typography": {
+    "bodyFont": "-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif",
+    "headingFont": "'Noto Serif SC','Songti SC','STSong',Georgia,serif",
+    "monoFont": "'SF Mono',Consolas,Monaco,monospace",
+    "bodySize": 15,
+    "headingSize": 18.5,
+    "subHeadingSize": 15.5,
+    "lineHeight": 1.96,
+    "letterSpacing": 0.55,
+    "paragraphSpacing": 19,
+    "sectionPaddingX": 0,
+    "maxWidth": 677
+  },
+  "shape": {
+    "radius": 6,
+    "borderWidth": 1,
+    "borderColor": "#E2D4C3"
+  },
+  "defaults": {
+    "showCover": true,
+    "showHeaderImage": true,
+    "showFooterImage": true,
+    "showIntroQuote": true,
+    "showToc": true,
+    "showSignature": true,
+    "showImageCaption": true
+  },
+  "variants": {
+    "cover": "folio_frame",
+    "chapterHeading": "centered_quiet",
+    "subHeading": "tinted_text",
+    "quoteCard": "corner_quote",
+    "conflictCallout": "amber_box",
+    "blockquote": "boxed",
+    "list": "clean_dash",
+    "divider": "dots",
+    "signature": "receipt"
+  },
+  "updatedAt": "2026-12-30T06:17:32.648Z"
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 383" width="900" height="383">
+  <rect width="900" height="383" fill="#FAF6EE"/>
+  <rect x="28" y="24" width="844" height="335" fill="none" stroke="#C8B9A6" stroke-width="1.2"/>
+  <rect x="38" y="34" width="824" height="315" fill="none" stroke="#DDD1C0" stroke-width="0.8"/>
+  <path d="M28 54 h26 v-30 M872 54 h-26 v-30 M28 329 h26 v30 M872 329 h-26 v30" fill="none" stroke="#8C5E34" stroke-width="1.4"/>
+  <rect x="772" y="256" width="44" height="44" rx="4" fill="#9E2A2B"/>
+  <rect x="776" y="260" width="36" height="36" rx="2" fill="none" stroke="#FAF6EE" stroke-width="1.2"/>
+  <text x="794" y="286" text-anchor="middle" font-family="serif" font-size="22" font-weight="700" fill="#FAF6EE">阅</text>
+  <line x1="100" y1="191" x2="100" y2="96" stroke="#C8B9A6" stroke-width="1"/>
+  <circle cx="100" cy="86" r="3.5" fill="#8C5E34"/>
+  <text x="100" y="280" font-family="serif" font-size="13" letter-spacing="4" fill="#8C7A66" transform="rotate(-90 100 280)">静读 · 随笔</text>
+</svg>

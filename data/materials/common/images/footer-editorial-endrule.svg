@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240">
+  <line x1="80" y1="86" x2="390" y2="86" stroke="#18181B" stroke-width="1"/>
+  <line x1="510" y1="86" x2="820" y2="86" stroke="#18181B" stroke-width="1"/>
+  <text x="450" y="92" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="700" letter-spacing="6" fill="#18181B">FIN</text>
+  <text x="450" y="142" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#27272A" letter-spacing="2">感谢你读到这里，我们下篇见</text>
+  <circle cx="450" cy="178" r="3" fill="#0F766E"/>
+  <circle cx="428" cy="178" r="2" fill="#A1A1AA"/>
+  <circle cx="472" cy="178" r="2" fill="#A1A1AA"/>
+</svg>

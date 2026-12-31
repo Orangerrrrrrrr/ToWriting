@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 48" width="120" height="48">
+  <g fill="none" stroke="#18181B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 14 L60 28 L76 14">
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="1.4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M44 24 L60 38 L76 24">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>

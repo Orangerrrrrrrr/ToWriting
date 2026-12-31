@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 32" width="240" height="32">
+  <line x1="16" y1="16" x2="96" y2="16" stroke="#A1A1AA" stroke-width="1"/>
+  <line x1="144" y1="16" x2="224" y2="16" stroke="#A1A1AA" stroke-width="1"/>
+  <text x="120" y="23" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#18181B">§</text>
+</svg>

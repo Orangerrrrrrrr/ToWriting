@@ -1,0 +1,1481 @@
+{
+  "themeId": "common",
+  "categories": [
+    "首图封面",
+    "尾图落款",
+    "透明线条",
+    "包围装饰",
+    "分割符",
+    "印章角标",
+    "艺术字",
+    "动图GIF",
+    "表情贴纸",
+    "正文配图"
+  ],
+  "items": [
+    {
+      "id": "line-hair-fade",
+      "themeId": "common",
+      "kind": "image",
+      "name": "渐隐细横线",
+      "category": "透明线条",
+      "description": "极细渐隐水平线，透明底，适合上下夹击标题或正文分隔",
+      "filename": "line-hair-fade.svg",
+      "url": "/media/materials/common/images/line-hair-fade.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "editorial",
+      "tags": [
+        "线条",
+        "极简",
+        "渐隐"
+      ]
+    },
+    {
+      "id": "line-double-rule",
+      "themeId": "common",
+      "kind": "image",
+      "name": "双细刊物线",
+      "category": "透明线条",
+      "description": "上下不等粗双横线，适合书评/评论类章节分隔或夹击金句",
+      "filename": "line-double-rule.svg",
+      "url": "/media/materials/common/images/line-double-rule.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "editorial",
+      "tags": [
+        "线条",
+        "双线",
+        "刊物"
+      ]
+    },
+    {
+      "id": "line-wave-gentle",
+      "themeId": "common",
+      "kind": "image",
+      "name": "轻波浪手绘线",
+      "category": "透明线条",
+      "description": "柔和正弦细波浪，适合随笔、夜谈与轻盈段落缓冲",
+      "filename": "line-wave-gentle.svg",
+      "url": "/media/materials/common/images/line-wave-gentle.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "oriental",
+      "tags": [
+        "线条",
+        "波浪",
+        "柔和"
+      ]
+    },
+    {
+      "id": "line-dash-editorial",
+      "themeId": "common",
+      "kind": "image",
+      "name": "短虚线标尺",
+      "category": "透明线条",
+      "description": "均匀短虚线，适合科普拆解/清单条目之间的轻隔断",
+      "filename": "line-dash-editorial.svg",
+      "url": "/media/materials/common/images/line-dash-editorial.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "editorial",
+      "tags": [
+        "线条",
+        "虚线",
+        "标尺"
+      ]
+    },
+    {
+      "id": "line-brush-stroke",
+      "themeId": "common",
+      "kind": "image",
+      "name": "淡墨短笔触",
+      "category": "透明线条",
+      "description": "手写感淡墨短笔划，适合插在标题下或金句下方作点缀",
+      "filename": "line-brush-stroke.svg",
+      "url": "/media/materials/common/images/line-brush-stroke.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "oriental",
+      "tags": [
+        "线条",
+        "毛笔",
+        "淡墨"
+      ]
+    },
+    {
+      "id": "line-teal-accent",
+      "themeId": "common",
+      "kind": "image",
+      "name": "冷青双点短线",
+      "category": "透明线条",
+      "description": "冷青细线配两端小圆点，适合「科普 · 素笺」上下包围重点结论",
+      "filename": "line-teal-accent.svg",
+      "url": "/media/materials/common/images/line-teal-accent.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "geometric",
+      "tags": [
+        "线条",
+        "冷青",
+        "双点"
+      ]
+    },
+    {
+      "id": "bracket-left-ink",
+      "themeId": "common",
+      "kind": "image",
+      "name": "左括弧 · 墨线",
+      "category": "包围装饰",
+      "description": "透明底左包围角标，搭配「左右包围文字」使用",
+      "filename": "bracket-left-ink.svg",
+      "url": "/media/materials/common/images/bracket-left-ink.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "editorial",
+      "tags": [
+        "包围",
+        "括弧",
+        "左"
+      ]
+    },
+    {
+      "id": "bracket-right-ink",
+      "themeId": "common",
+      "kind": "image",
+      "name": "右括弧 · 墨线",
+      "category": "包围装饰",
+      "description": "透明底右包围角标，搭配「左括弧 · 墨线」左右包围金句",
+      "filename": "bracket-right-ink.svg",
+      "url": "/media/materials/common/images/bracket-right-ink.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "editorial",
+      "tags": [
+        "包围",
+        "括弧",
+        "右"
+      ]
+    },
+    {
+      "id": "bracket-left-quote",
+      "themeId": "common",
+      "kind": "image",
+      "name": "左引号 · 衬线",
+      "category": "包围装饰",
+      "description": "透明底大号留白左引号，适合左右包围夜谈/书评摘录",
+      "filename": "bracket-left-quote.svg",
+      "url": "/media/materials/common/images/bracket-left-quote.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "editorial",
+      "tags": [
+        "包围",
+        "引号",
+        "左"
+      ]
+    },
+    {
+      "id": "bracket-right-quote",
+      "themeId": "common",
+      "kind": "image",
+      "name": "右引号 · 衬线",
+      "category": "包围装饰",
+      "description": "透明底大号留白右引号，搭配左引号使用",
+      "filename": "bracket-right-quote.svg",
+      "url": "/media/materials/common/images/bracket-right-quote.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "editorial",
+      "tags": [
+        "包围",
+        "引号",
+        "右"
+      ]
+    },
+    {
+      "id": "div-diamond-trio",
+      "themeId": "common",
+      "kind": "image",
+      "name": "三菱形极简分割",
+      "category": "分割符",
+      "description": "几何感三菱形，适合知识科普章节转场",
+      "filename": "div-diamond-trio.svg",
+      "url": "/media/materials/common/images/div-diamond-trio.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "geometric",
+      "tags": [
+        "分割符",
+        "菱形"
+      ]
+    },
+    {
+      "id": "div-moon-star",
+      "themeId": "common",
+      "kind": "image",
+      "name": "新月微星分割",
+      "category": "分割符",
+      "description": "安静的新月与微星，适合「夜谈 · 微墨」章节呼吸点",
+      "filename": "div-moon-star.svg",
+      "url": "/media/materials/common/images/div-moon-star.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "oriental",
+      "tags": [
+        "分割符",
+        "月亮",
+        "星辰"
+      ]
+    },
+    {
+      "id": "div-leaf-sprig",
+      "themeId": "common",
+      "kind": "image",
+      "name": "鼠尾草细叶枝",
+      "category": "分割符",
+      "description": "极简植物细枝，透明底，呼应品牌鼠尾草绿色系",
+      "filename": "div-leaf-sprig.svg",
+      "url": "/media/materials/common/images/div-leaf-sprig.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "oriental",
+      "tags": [
+        "分割符",
+        "枝叶",
+        "东方"
+      ]
+    },
+    {
+      "id": "div-end-mark",
+      "themeId": "common",
+      "kind": "image",
+      "name": "文末方印 · 完",
+      "category": "尾图落款",
+      "description": "克制方形小印记，适合替代冗长感谢语做安静收尾",
+      "filename": "div-end-mark.svg",
+      "url": "/media/materials/common/images/div-end-mark.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "editorial",
+      "tags": [
+        "分割符",
+        "结尾"
+      ]
+    },
+    {
+      "id": "emoji-sparkles",
+      "themeId": "common",
+      "kind": "image",
+      "name": "闪光灵感",
+      "category": "表情贴纸",
+      "description": "来源：GitHub microsoft/fluentui-emoji（MIT 开源协议）",
+      "filename": "fluent-sparkles.svg",
+      "url": "/media/materials/common/images/fluent-sparkles.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "geometric",
+      "tags": [
+        "贴纸",
+        "闪光",
+        "灵感"
+      ]
+    },
+    {
+      "id": "emoji-bulb",
+      "themeId": "common",
+      "kind": "image",
+      "name": "灯泡洞察",
+      "category": "表情贴纸",
+      "description": "来源：GitHub microsoft/fluentui-emoji（MIT 开源协议）",
+      "filename": "fluent-light-bulb.svg",
+      "url": "/media/materials/common/images/fluent-light-bulb.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "geometric",
+      "tags": [
+        "贴纸",
+        "灯泡",
+        "洞察"
+      ]
+    },
+    {
+      "id": "emoji-book",
+      "themeId": "common",
+      "kind": "image",
+      "name": "翻开的书",
+      "category": "表情贴纸",
+      "description": "来源：GitHub microsoft/fluentui-emoji（MIT 开源协议）",
+      "filename": "fluent-open-book.svg",
+      "url": "/media/materials/common/images/fluent-open-book.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "editorial",
+      "tags": [
+        "贴纸",
+        "书本",
+        "阅读"
+      ]
+    },
+    {
+      "id": "emoji-moon",
+      "themeId": "common",
+      "kind": "image",
+      "name": "弯月夜谈",
+      "category": "表情贴纸",
+      "description": "来源：GitHub microsoft/fluentui-emoji（MIT 开源协议）",
+      "filename": "fluent-crescent-moon.svg",
+      "url": "/media/materials/common/images/fluent-crescent-moon.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "oriental",
+      "tags": [
+        "贴纸",
+        "月亮",
+        "夜谈"
+      ]
+    },
+    {
+      "id": "emoji-feather",
+      "themeId": "common",
+      "kind": "image",
+      "name": "羽毛笔迹",
+      "category": "表情贴纸",
+      "description": "来源：GitHub microsoft/fluentui-emoji（MIT 开源协议）",
+      "filename": "fluent-feather.svg",
+      "url": "/media/materials/common/images/fluent-feather.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "oriental",
+      "tags": [
+        "贴纸",
+        "羽毛",
+        "写作"
+      ]
+    },
+    {
+      "id": "emoji-bookmark",
+      "themeId": "common",
+      "kind": "image",
+      "name": "书签标注",
+      "category": "表情贴纸",
+      "description": "来源：GitHub microsoft/fluentui-emoji（MIT 开源协议）",
+      "filename": "fluent-bookmark.svg",
+      "url": "/media/materials/common/images/fluent-bookmark.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "editorial",
+      "tags": [
+        "贴纸",
+        "书签",
+        "标注"
+      ]
+    },
+    {
+      "id": "emoji-thought",
+      "themeId": "common",
+      "kind": "image",
+      "name": "思考气泡",
+      "category": "表情贴纸",
+      "description": "来源：GitHub microsoft/fluentui-emoji（MIT 开源协议）",
+      "filename": "fluent-thought-balloon.svg",
+      "url": "/media/materials/common/images/fluent-thought-balloon.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "vintage",
+      "tags": [
+        "贴纸",
+        "思考",
+        "气泡"
+      ]
+    },
+    {
+      "id": "emoji-seedling",
+      "themeId": "common",
+      "kind": "image",
+      "name": "新芽生长",
+      "category": "表情贴纸",
+      "description": "来源：GitHub microsoft/fluentui-emoji（MIT 开源协议）",
+      "filename": "fluent-seedling.svg",
+      "url": "/media/materials/common/images/fluent-seedling.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "oriental",
+      "tags": [
+        "贴纸",
+        "新芽",
+        "成长"
+      ]
+    },
+    {
+      "id": "emoji-coffee",
+      "themeId": "common",
+      "kind": "image",
+      "name": "热饮夜读",
+      "category": "表情贴纸",
+      "description": "来源：GitHub microsoft/fluentui-emoji（MIT 开源协议）",
+      "filename": "fluent-hot-beverage.svg",
+      "url": "/media/materials/common/images/fluent-hot-beverage.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "vintage",
+      "tags": [
+        "贴纸",
+        "热饮",
+        "咖啡"
+      ]
+    },
+    {
+      "id": "emoji-magnifier",
+      "themeId": "common",
+      "kind": "image",
+      "name": "探索放大镜",
+      "category": "表情贴纸",
+      "description": "来源：GitHub microsoft/fluentui-emoji（MIT 开源协议）",
+      "filename": "fluent-magnifier.svg",
+      "url": "/media/materials/common/images/fluent-magnifier.svg",
+      "createdAt": "2026-12-29T04:27:44.620Z",
+      "updatedAt": "2026-12-29T04:27:44.620Z",
+      "style": "geometric",
+      "tags": [
+        "贴纸",
+        "放大镜",
+        "科普"
+      ]
+    },
+    {
+      "id": "header-editorial-masthead",
+      "themeId": "common",
+      "kind": "image",
+      "name": "报刊通栏刊头",
+      "category": "首图封面",
+      "description": "黑白灰经典报刊头版骨架，可叠加标题或带入创作工坊二次编辑",
+      "style": "editorial",
+      "tags": [
+        "首图",
+        "报刊",
+        "极简",
+        "黑白",
+        "头版"
+      ],
+      "filename": "header-editorial-masthead.svg",
+      "url": "/media/materials/common/images/header-editorial-masthead.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "header-editorial-split",
+      "themeId": "common",
+      "kind": "image",
+      "name": "极简分栏几何首图",
+      "category": "首图封面",
+      "description": "左侧留白排版区 + 右侧克制几何构图，适合科技与方法论专栏",
+      "style": "editorial",
+      "tags": [
+        "首图",
+        "极简",
+        "分栏",
+        "留白"
+      ],
+      "filename": "header-editorial-split.svg",
+      "url": "/media/materials/common/images/header-editorial-split.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "header-oriental-scroll",
+      "themeId": "common",
+      "kind": "image",
+      "name": "宣纸卷轴印章首图",
+      "category": "首图封面",
+      "description": "温润宣纸底色 + 双细边框 + 朱红印章位，适合随笔与文化评论",
+      "style": "oriental",
+      "tags": [
+        "首图",
+        "东方",
+        "宣纸",
+        "印章",
+        "书卷"
+      ],
+      "filename": "header-oriental-scroll.svg",
+      "url": "/media/materials/common/images/header-oriental-scroll.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "header-oriental-moon",
+      "themeId": "common",
+      "kind": "image",
+      "name": "远山孤月留白首图",
+      "category": "首图封面",
+      "description": "淡墨层叠远山配暖金孤月，极简东方意境，适合夜谈与读书笔记",
+      "style": "oriental",
+      "tags": [
+        "首图",
+        "东方",
+        "山水",
+        "月亮",
+        "夜谈"
+      ],
+      "filename": "header-oriental-moon.svg",
+      "url": "/media/materials/common/images/header-oriental-moon.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "header-vintage-ticket",
+      "themeId": "common",
+      "kind": "image",
+      "name": "复古打孔票据首图",
+      "category": "首图封面",
+      "description": "两侧半圆撕孔 + 复古虚线框与条码角标，适合播客、游记、特辑",
+      "style": "vintage",
+      "tags": [
+        "首图",
+        "复古",
+        "票据",
+        "车票",
+        "齿孔"
+      ],
+      "filename": "header-vintage-ticket.svg",
+      "url": "/media/materials/common/images/header-vintage-ticket.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "header-vintage-film",
+      "themeId": "common",
+      "kind": "image",
+      "name": "复古胶片齿孔首图",
+      "category": "首图封面",
+      "description": "深炭胶片边框与上下齿孔，适合电影短评、摄影日志与人物访谈",
+      "style": "vintage",
+      "tags": [
+        "首图",
+        "复古",
+        "胶片",
+        "影评",
+        "电影"
+      ],
+      "filename": "header-vintage-film.svg",
+      "url": "/media/materials/common/images/header-vintage-film.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "header-geo-bauhaus",
+      "themeId": "common",
+      "kind": "image",
+      "name": "包豪斯几何首图",
+      "category": "首图封面",
+      "description": "高辨识度现代几何构成底图，适合产品分析、设计与趋势洞察",
+      "style": "geometric",
+      "tags": [
+        "首图",
+        "几何",
+        "包豪斯",
+        "现代",
+        "撞色"
+      ],
+      "filename": "header-geo-bauhaus.svg",
+      "url": "/media/materials/common/images/header-geo-bauhaus.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "header-geo-grid",
+      "themeId": "common",
+      "kind": "image",
+      "name": "精密坐标点阵首图",
+      "category": "首图封面",
+      "description": "极细坐标线与淡点阵纹理，适合科普拆解、AI 教程与工程复盘",
+      "style": "geometric",
+      "tags": [
+        "首图",
+        "几何",
+        "网格",
+        "点阵",
+        "科技"
+      ],
+      "filename": "header-geo-grid.svg",
+      "url": "/media/materials/common/images/header-geo-grid.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "footer-editorial-receipt",
+      "themeId": "common",
+      "kind": "image",
+      "name": "读者回执尾栏",
+      "category": "尾图落款",
+      "description": "细边框读者回执落款底板，自带点赞/在看/转发引导节奏",
+      "style": "editorial",
+      "tags": [
+        "尾图",
+        "回执",
+        "极简",
+        "三连"
+      ],
+      "filename": "footer-editorial-receipt.svg",
+      "url": "/media/materials/common/images/footer-editorial-receipt.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "footer-editorial-endrule",
+      "themeId": "common",
+      "kind": "image",
+      "name": "刊尾 FIN 极简落款",
+      "category": "尾图落款",
+      "description": "高留白极简刊尾 FIN 标记，适合严肃长文与观察随笔",
+      "style": "editorial",
+      "tags": [
+        "尾图",
+        "极简",
+        "FIN",
+        "细线"
+      ],
+      "filename": "footer-editorial-endrule.svg",
+      "url": "/media/materials/common/images/footer-editorial-endrule.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "footer-oriental-seal",
+      "themeId": "common",
+      "kind": "image",
+      "name": "东方闲章尾图",
+      "category": "尾图落款",
+      "description": "温润宣纸横幅配朱红「完」字方印，适合文学、夜谈与人文",
+      "style": "oriental",
+      "tags": [
+        "尾图",
+        "东方",
+        "印章",
+        "宣纸"
+      ],
+      "filename": "footer-oriental-seal.svg",
+      "url": "/media/materials/common/images/footer-oriental-seal.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "footer-oriental-inkwave",
+      "themeId": "common",
+      "kind": "image",
+      "name": "水墨淡峰结语尾栏",
+      "category": "尾图落款",
+      "description": "底部淡墨曲线山影，温柔收束全文情绪",
+      "style": "oriental",
+      "tags": [
+        "尾图",
+        "东方",
+        "水墨",
+        "山峦"
+      ],
+      "filename": "footer-oriental-inkwave.svg",
+      "url": "/media/materials/common/images/footer-oriental-inkwave.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "footer-vintage-coupon",
+      "themeId": "common",
+      "kind": "image",
+      "name": "复古撕票三连券",
+      "category": "尾图落款",
+      "description": "虚线撕票式三栏交互提醒，复古感强",
+      "style": "vintage",
+      "tags": [
+        "尾图",
+        "复古",
+        "票据",
+        "三连"
+      ],
+      "filename": "footer-vintage-coupon.svg",
+      "url": "/media/materials/common/images/footer-vintage-coupon.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "footer-vintage-postmark",
+      "themeId": "common",
+      "kind": "image",
+      "name": "复古邮戳尾栏",
+      "category": "尾图落款",
+      "description": "带圆形邮戳与水波邮纹的明信片风格落款",
+      "style": "vintage",
+      "tags": [
+        "尾图",
+        "复古",
+        "邮戳",
+        "明信片"
+      ],
+      "filename": "footer-vintage-postmark.svg",
+      "url": "/media/materials/common/images/footer-vintage-postmark.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "footer-geo-triple-cta",
+      "themeId": "common",
+      "kind": "image",
+      "name": "几何三连胶囊尾栏",
+      "category": "尾图落款",
+      "description": "现代冷青 + 深炭几何底栏，醒目三连引导",
+      "style": "geometric",
+      "tags": [
+        "尾图",
+        "几何",
+        "胶囊",
+        "互动"
+      ],
+      "filename": "footer-geo-triple-cta.svg",
+      "url": "/media/materials/common/images/footer-geo-triple-cta.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "footer-geo-wave-bar",
+      "themeId": "common",
+      "kind": "image",
+      "name": "几何律动收尾横幅",
+      "category": "尾图落款",
+      "description": "清爽现代线条与几何点阵构成的轻盈尾条",
+      "style": "geometric",
+      "tags": [
+        "尾图",
+        "几何",
+        "波浪",
+        "现代"
+      ],
+      "filename": "footer-geo-wave-bar.svg",
+      "url": "/media/materials/common/images/footer-geo-wave-bar.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "line-editorial-crosshair",
+      "themeId": "common",
+      "kind": "image",
+      "name": "准星刻度细线",
+      "category": "透明线条",
+      "description": "极细水平线搭配中央十字准星，适合科技与分析文章",
+      "style": "editorial",
+      "tags": [
+        "线条",
+        "极简",
+        "刻度",
+        "准星"
+      ],
+      "filename": "line-editorial-crosshair.svg",
+      "url": "/media/materials/common/images/line-editorial-crosshair.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "line-oriental-bamboo",
+      "themeId": "common",
+      "kind": "image",
+      "name": "细竹节分界线",
+      "category": "透明线条",
+      "description": "东方雅致细竹节线条，适合人文与生活随笔",
+      "style": "oriental",
+      "tags": [
+        "线条",
+        "东方",
+        "竹节",
+        "淡雅"
+      ],
+      "filename": "line-oriental-bamboo.svg",
+      "url": "/media/materials/common/images/line-oriental-bamboo.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "line-oriental-cloud",
+      "themeId": "common",
+      "kind": "image",
+      "name": "祥云端头细线",
+      "category": "透明线条",
+      "description": "卷云端头与细长主线，古朴克制",
+      "style": "oriental",
+      "tags": [
+        "线条",
+        "东方",
+        "祥云",
+        "古风"
+      ],
+      "filename": "line-oriental-cloud.svg",
+      "url": "/media/materials/common/images/line-oriental-cloud.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "line-vintage-perforation",
+      "themeId": "common",
+      "kind": "image",
+      "name": "票据撕孔虚线",
+      "category": "透明线条",
+      "description": "复古票据风格的等距圆孔撕开线",
+      "style": "vintage",
+      "tags": [
+        "线条",
+        "复古",
+        "撕孔",
+        "虚线"
+      ],
+      "filename": "line-vintage-perforation.svg",
+      "url": "/media/materials/common/images/line-vintage-perforation.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "line-geo-chevron",
+      "themeId": "common",
+      "kind": "image",
+      "name": "几何折线波纹",
+      "category": "透明线条",
+      "description": "锋利连续折线，适合年轻化科普与清单隔断",
+      "style": "geometric",
+      "tags": [
+        "线条",
+        "几何",
+        "锯齿",
+        "现代"
+      ],
+      "filename": "line-geo-chevron.svg",
+      "url": "/media/materials/common/images/line-geo-chevron.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "line-geo-dots-grad",
+      "themeId": "common",
+      "kind": "image",
+      "name": "疏密渐变圆点线",
+      "category": "透明线条",
+      "description": "由中心向两端逐渐变小的节奏圆点线",
+      "style": "geometric",
+      "tags": [
+        "线条",
+        "几何",
+        "圆点",
+        "渐变"
+      ],
+      "filename": "line-geo-dots-grad.svg",
+      "url": "/media/materials/common/images/line-geo-dots-grad.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "frame-editorial-corners",
+      "themeId": "common",
+      "kind": "image",
+      "name": "取景四角框线",
+      "category": "包围装饰",
+      "description": "透明底纤细四角取景框，适合上下夹击或金句强调",
+      "style": "editorial",
+      "tags": [
+        "包围",
+        "极简",
+        "取景框",
+        "四角"
+      ],
+      "filename": "frame-editorial-corners.svg",
+      "url": "/media/materials/common/images/frame-editorial-corners.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "frame-oriental-cloud-l",
+      "themeId": "common",
+      "kind": "image",
+      "name": "左括弧 · 回纹",
+      "category": "包围装饰",
+      "description": "东方回纹左侧括弧，配「左右包围文字」",
+      "style": "oriental",
+      "tags": [
+        "包围",
+        "东方",
+        "左括弧",
+        "回纹"
+      ],
+      "filename": "frame-oriental-cloud-l.svg",
+      "url": "/media/materials/common/images/frame-oriental-cloud-l.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "frame-oriental-cloud-r",
+      "themeId": "common",
+      "kind": "image",
+      "name": "右括弧 · 回纹",
+      "category": "包围装饰",
+      "description": "东方回纹右侧括弧，配「左右包围文字」",
+      "style": "oriental",
+      "tags": [
+        "包围",
+        "东方",
+        "右括弧",
+        "回纹"
+      ],
+      "filename": "frame-oriental-cloud-r.svg",
+      "url": "/media/materials/common/images/frame-oriental-cloud-r.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "frame-vintage-tape-l",
+      "themeId": "common",
+      "kind": "image",
+      "name": "和纸胶带贴条 · 左",
+      "category": "包围装饰",
+      "description": "半透明和纸胶带贴条，手帐与随笔感十足",
+      "style": "vintage",
+      "tags": [
+        "包围",
+        "复古",
+        "胶带",
+        "手帐"
+      ],
+      "filename": "frame-vintage-tape-l.svg",
+      "url": "/media/materials/common/images/frame-vintage-tape-l.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "frame-vintage-tape-r",
+      "themeId": "common",
+      "kind": "image",
+      "name": "和纸胶带贴条 · 右",
+      "category": "包围装饰",
+      "description": "冷青半透明和纸胶带贴条，适合搭配照片或金句",
+      "style": "vintage",
+      "tags": [
+        "包围",
+        "复古",
+        "胶带",
+        "手帐"
+      ],
+      "filename": "frame-vintage-tape-r.svg",
+      "url": "/media/materials/common/images/frame-vintage-tape-r.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "frame-geo-slash-l",
+      "themeId": "common",
+      "kind": "image",
+      "name": "几何斜杠括 · 左",
+      "category": "包围装饰",
+      "description": "锐利几何双斜杠左括号",
+      "style": "geometric",
+      "tags": [
+        "包围",
+        "几何",
+        "斜杠",
+        "现代"
+      ],
+      "filename": "frame-geo-slash-l.svg",
+      "url": "/media/materials/common/images/frame-geo-slash-l.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "frame-geo-slash-r",
+      "themeId": "common",
+      "kind": "image",
+      "name": "几何斜杠括 · 右",
+      "category": "包围装饰",
+      "description": "锐利几何双斜杠右括号",
+      "style": "geometric",
+      "tags": [
+        "包围",
+        "几何",
+        "斜杠",
+        "现代"
+      ],
+      "filename": "frame-geo-slash-r.svg",
+      "url": "/media/materials/common/images/frame-geo-slash-r.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "frame-editorial-under-bracket",
+      "themeId": "common",
+      "kind": "image",
+      "name": "托底方括弧",
+      "category": "包围装饰",
+      "description": "置于标题或金句下方的纤细托底括弧",
+      "style": "editorial",
+      "tags": [
+        "包围",
+        "极简",
+        "托底",
+        "方括弧"
+      ],
+      "filename": "frame-editorial-under-bracket.svg",
+      "url": "/media/materials/common/images/frame-editorial-under-bracket.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "div-editorial-asterisk",
+      "themeId": "common",
+      "kind": "image",
+      "name": "三星号刊物分隔",
+      "category": "分割符",
+      "description": "古典文学刊物经典三星号 * * * 分隔",
+      "style": "editorial",
+      "tags": [
+        "分割符",
+        "星号",
+        "刊物",
+        "极简"
+      ],
+      "filename": "div-editorial-asterisk.svg",
+      "url": "/media/materials/common/images/div-editorial-asterisk.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "div-editorial-section-num",
+      "themeId": "common",
+      "kind": "image",
+      "name": "章节符 § 分隔",
+      "category": "分割符",
+      "description": "细线夹击经典 § 章节符号",
+      "style": "editorial",
+      "tags": [
+        "分割符",
+        "章节",
+        "刊物",
+        "优雅"
+      ],
+      "filename": "div-editorial-section-num.svg",
+      "url": "/media/materials/common/images/div-editorial-section-num.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "div-oriental-lantern",
+      "themeId": "common",
+      "kind": "image",
+      "name": "花窗菱格分隔",
+      "category": "分割符",
+      "description": "东方园林花窗启发的对称菱格小饰",
+      "style": "oriental",
+      "tags": [
+        "分割符",
+        "东方",
+        "花窗",
+        "菱格"
+      ],
+      "filename": "div-oriental-lantern.svg",
+      "url": "/media/materials/common/images/div-oriental-lantern.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "div-vintage-scissors",
+      "themeId": "common",
+      "kind": "image",
+      "name": "剪刀撕开分隔符",
+      "category": "分割符",
+      "description": "趣味虚线剪刀分隔，适合教程或分割彩蛋",
+      "style": "vintage",
+      "tags": [
+        "分割符",
+        "复古",
+        "剪刀",
+        "虚线"
+      ],
+      "filename": "div-vintage-scissors.svg",
+      "url": "/media/materials/common/images/div-vintage-scissors.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "div-geo-orbit",
+      "themeId": "common",
+      "kind": "image",
+      "name": "轨道星点分隔符",
+      "category": "分割符",
+      "description": "极简轨道圆环与星点组合分隔",
+      "style": "geometric",
+      "tags": [
+        "分割符",
+        "几何",
+        "星球",
+        "轨道"
+      ],
+      "filename": "div-geo-orbit.svg",
+      "url": "/media/materials/common/images/div-geo-orbit.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "div-geo-bars",
+      "themeId": "common",
+      "kind": "image",
+      "name": "音浪竖条分隔符",
+      "category": "分割符",
+      "description": "对称律动竖条，适合播客笔记与音乐推荐",
+      "style": "geometric",
+      "tags": [
+        "分割符",
+        "几何",
+        "音浪",
+        "播客"
+      ],
+      "filename": "div-geo-bars.svg",
+      "url": "/media/materials/common/images/div-geo-bars.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "stamp-editorial-pick",
+      "themeId": "common",
+      "kind": "image",
+      "name": "编辑精选椭圆印章",
+      "category": "印章角标",
+      "description": "EDITORS PICK 极简椭圆线条印章",
+      "style": "editorial",
+      "tags": [
+        "印章",
+        "角标",
+        "精选",
+        "英文"
+      ],
+      "filename": "stamp-editorial-pick.svg",
+      "url": "/media/materials/common/images/stamp-editorial-pick.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "stamp-editorial-note",
+      "themeId": "common",
+      "kind": "image",
+      "name": "NOTE 极简矩形签",
+      "category": "印章角标",
+      "description": "清爽线框 NOTE 标签，适合小段补充",
+      "style": "editorial",
+      "tags": [
+        "印章",
+        "角标",
+        "NOTE",
+        "极简"
+      ],
+      "filename": "stamp-editorial-note.svg",
+      "url": "/media/materials/common/images/stamp-editorial-note.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "stamp-oriental-chu",
+      "themeId": "common",
+      "kind": "image",
+      "name": "朱红「阅」字闲章",
+      "category": "印章角标",
+      "description": "传统朱红白文方印，适合文末或标题角标",
+      "style": "oriental",
+      "tags": [
+        "印章",
+        "东方",
+        "朱红",
+        "闲章"
+      ],
+      "filename": "stamp-oriental-chu.svg",
+      "url": "/media/materials/common/images/stamp-oriental-chu.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "stamp-oriental-jing",
+      "themeId": "common",
+      "kind": "image",
+      "name": "朱红「精」字阳印",
+      "category": "印章角标",
+      "description": "传统红框朱文方印，清爽透底",
+      "style": "oriental",
+      "tags": [
+        "印章",
+        "东方",
+        "朱红",
+        "精选"
+      ],
+      "filename": "stamp-oriental-jing.svg",
+      "url": "/media/materials/common/images/stamp-oriental-jing.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "stamp-vintage-approved",
+      "themeId": "common",
+      "kind": "image",
+      "name": "复古邮戳「已阅」",
+      "category": "印章角标",
+      "description": "圆形复古双环邮戳，适合文末打卡与合集",
+      "style": "vintage",
+      "tags": [
+        "印章",
+        "复古",
+        "邮戳",
+        "已阅"
+      ],
+      "filename": "stamp-vintage-approved.svg",
+      "url": "/media/materials/common/images/stamp-vintage-approved.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "stamp-vintage-issue",
+      "themeId": "common",
+      "kind": "image",
+      "name": "刊号 NO.01 票签",
+      "category": "印章角标",
+      "description": "复古撕角刊号贴纸，适合连载专栏",
+      "style": "vintage",
+      "tags": [
+        "印章",
+        "复古",
+        "刊号",
+        "票签"
+      ],
+      "filename": "stamp-vintage-issue.svg",
+      "url": "/media/materials/common/images/stamp-vintage-issue.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "stamp-geo-new",
+      "themeId": "common",
+      "kind": "image",
+      "name": "几何胶囊 NEW",
+      "category": "印章角标",
+      "description": "醒目几何胶囊标签，适合新品测评与首发",
+      "style": "geometric",
+      "tags": [
+        "印章",
+        "几何",
+        "NEW",
+        "角标"
+      ],
+      "filename": "stamp-geo-new.svg",
+      "url": "/media/materials/common/images/stamp-geo-new.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "stamp-geo-key",
+      "themeId": "common",
+      "kind": "image",
+      "name": "几何菱形 KEY",
+      "category": "印章角标",
+      "description": "棱角鲜明的菱形重点角标",
+      "style": "geometric",
+      "tags": [
+        "印章",
+        "几何",
+        "KEY",
+        "重点"
+      ],
+      "filename": "stamp-geo-key.svg",
+      "url": "/media/materials/common/images/stamp-geo-key.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "wordart-editorial-read",
+      "themeId": "common",
+      "kind": "image",
+      "name": "艺术字 · 深度阅读",
+      "category": "艺术字",
+      "description": "极简衬线中文 + 英文副标，透明底无损缩放",
+      "style": "editorial",
+      "tags": [
+        "艺术字",
+        "阅读",
+        "极简",
+        "标题"
+      ],
+      "filename": "wordart-editorial-read.svg",
+      "url": "/media/materials/common/images/wordart-editorial-read.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "wordart-oriental-suibi",
+      "themeId": "common",
+      "kind": "image",
+      "name": "艺术字 · 随笔",
+      "category": "艺术字",
+      "description": "书卷衬线「随笔」搭配朱红小印",
+      "style": "oriental",
+      "tags": [
+        "艺术字",
+        "东方",
+        "随笔",
+        "印章"
+      ],
+      "filename": "wordart-oriental-suibi.svg",
+      "url": "/media/materials/common/images/wordart-oriental-suibi.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "wordart-vintage-special",
+      "themeId": "common",
+      "kind": "image",
+      "name": "艺术字 · 本期特辑",
+      "category": "艺术字",
+      "description": "复古硬投影块面艺术字，适合专题开篇",
+      "style": "vintage",
+      "tags": [
+        "艺术字",
+        "复古",
+        "特辑",
+        "立体"
+      ],
+      "filename": "wordart-vintage-special.svg",
+      "url": "/media/materials/common/images/wordart-vintage-special.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "wordart-geo-focus",
+      "themeId": "common",
+      "kind": "image",
+      "name": "艺术字 · 焦点观察",
+      "category": "艺术字",
+      "description": "冷青几何强调块 + 现代黑体字标",
+      "style": "geometric",
+      "tags": [
+        "艺术字",
+        "几何",
+        "焦点",
+        "斜切"
+      ],
+      "filename": "wordart-geo-focus.svg",
+      "url": "/media/materials/common/images/wordart-geo-focus.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "anim-editorial-pulse-dot",
+      "themeId": "common",
+      "kind": "image",
+      "name": "动态 · 呼吸圆点细线",
+      "category": "动图GIF",
+      "description": "轻量零 JS SMIL 动效：中央圆点柔和呼吸，适合章节过渡",
+      "style": "editorial",
+      "tags": [
+        "动效",
+        "动态",
+        "呼吸",
+        "分割线"
+      ],
+      "filename": "anim-editorial-pulse-dot.svg",
+      "url": "/media/materials/common/images/anim-editorial-pulse-dot.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "anim-editorial-reading-bar",
+      "themeId": "common",
+      "kind": "image",
+      "name": "动态 · 流光分隔条",
+      "category": "动图GIF",
+      "description": "极简细线上一枚亮点缓缓扫过，零外链秒开",
+      "style": "editorial",
+      "tags": [
+        "动效",
+        "动态",
+        "流光",
+        "线条"
+      ],
+      "filename": "anim-editorial-reading-bar.svg",
+      "url": "/media/materials/common/images/anim-editorial-reading-bar.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "anim-oriental-floating-moon",
+      "themeId": "common",
+      "kind": "image",
+      "name": "动态 · 星光微闪分隔",
+      "category": "动图GIF",
+      "description": "三枚细星交替微闪，静谧东方氛围",
+      "style": "oriental",
+      "tags": [
+        "动效",
+        "动态",
+        "东方",
+        "星光"
+      ],
+      "filename": "anim-oriental-floating-moon.svg",
+      "url": "/media/materials/common/images/anim-oriental-floating-moon.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "anim-vintage-scroll-arrow",
+      "themeId": "common",
+      "kind": "image",
+      "name": "动态 · 律动下滑引导",
+      "category": "动图GIF",
+      "description": "轻盈上下起伏的引导箭头，提示读者继续阅读",
+      "style": "vintage",
+      "tags": [
+        "动效",
+        "动态",
+        "箭头",
+        "引导"
+      ],
+      "filename": "anim-vintage-scroll-arrow.svg",
+      "url": "/media/materials/common/images/anim-vintage-scroll-arrow.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "anim-geo-orbit-spin",
+      "themeId": "common",
+      "kind": "image",
+      "name": "动态 · 旋转轨道星徽",
+      "category": "动图GIF",
+      "description": "极简轨道光点缓慢公转，现代感十足",
+      "style": "geometric",
+      "tags": [
+        "动效",
+        "动态",
+        "几何",
+        "旋转"
+      ],
+      "filename": "anim-geo-orbit-spin.svg",
+      "url": "/media/materials/common/images/anim-geo-orbit-spin.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    },
+    {
+      "id": "anim-geo-triple-heart",
+      "themeId": "common",
+      "kind": "image",
+      "name": "动态 · 三连互动微跳",
+      "category": "动图GIF",
+      "description": "文末点赞/在看/转发轻提示动效角标",
+      "style": "geometric",
+      "tags": [
+        "动效",
+        "动态",
+        "三连",
+        "点赞"
+      ],
+      "filename": "anim-geo-triple-heart.svg",
+      "url": "/media/materials/common/images/anim-geo-triple-heart.svg",
+      "createdAt": "2026-12-30T08:24:30.125Z",
+      "updatedAt": "2026-12-30T08:24:30.125Z"
+    }
+  ],
+  "updatedAt": "2026-12-30T08:24:30.125Z"
+}

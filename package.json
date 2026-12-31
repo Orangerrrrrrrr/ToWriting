@@ -1,0 +1,37 @@
+{
+  "name": "towriting",
+  "version": "1.1.0",
+  "private": true,
+  "license": "MIT",
+  "author": "W1cheng",
+  "homepage": "https://github.com/Orangerrrrrrrr/ToWriting",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Orangerrrrrrrr/ToWriting.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Orangerrrrrrrr/ToWriting/issues"
+  },
+  "description": "公众号智能诊断与合规排版工作台（API Key + MCP 双通道 / 确定性编译引擎 / Eucalyptus-Sage Studio）",
+  "workspaces": [
+    "packages/core",
+    "packages/server",
+    "packages/mcp",
+    "packages/web"
+  ],
+  "scripts": {
+    "build:core": "npm run build -w @towriting/core",
+    "build:server": "npm run build -w @towriting/server",
+    "build:mcp": "npm run build -w @towriting/mcp",
+    "build:web": "npm run build -w @towriting/web",
+    "build": "npm run build:core && npm run build:server && npm run build:mcp && npm run build:web",
+    "test": "npm run build:core && npm run test -w @towriting/core",
+    "dev:server": "npm run build:core && npm run dev -w @towriting/server",
+    "dev:web": "npm run dev -w @towriting/web",
+    "start": "npm run start -w @towriting/server",
+    "mcp": "node packages/mcp/dist/index.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

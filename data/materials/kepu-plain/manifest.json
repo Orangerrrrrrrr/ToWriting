@@ -1,0 +1,28 @@
+{
+  "themeId": "kepu-plain",
+  "items": [
+    {
+      "id": "kepu-divider-rule",
+      "themeId": "kepu-plain",
+      "kind": "snippet",
+      "name": "素笺 · 冷青短线分割",
+      "category": "线条片段",
+      "description": "无底色板，克制短横线分隔段落节奏。",
+      "html": "<section style=\"margin:26px 20px;text-align:center;\"><span style=\"display:inline-block;width:44px;height:1.5px;background:#0F766E;\"><span leaf=\"\"><br></span></span></section>",
+      "createdAt": "2026-12-29T03:41:06.535Z",
+      "updatedAt": "2026-12-29T03:41:06.535Z"
+    },
+    {
+      "id": "kepu-key-note",
+      "themeId": "kepu-plain",
+      "kind": "snippet",
+      "name": "素笺 · 左线重点句",
+      "category": "线条片段",
+      "description": "无背景色，仅用冷青细竖线标出科普核心结论。",
+      "html": "<section style=\"margin:20px 20px;padding:3px 0 3px 14px;border-left:2.5px solid #0F766E;\"><p style=\"margin:0;font-size:14.5px;color:#111827;line-height:1.85;font-weight:600;\"><span leaf=\"\">这里填写需要读者记住的核心科普结论。</span></p></section>",
+      "createdAt": "2026-12-29T03:41:06.535Z",
+      "updatedAt": "2026-12-29T03:41:06.535Z"
+    }
+  ],
+  "updatedAt": "2026-12-29T03:46:06.144Z"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "shuying-note",
+  "name": "书影 · 折页",
+  "englishName": "Paperback Folio",
+  "description": "人文书评折页风，衬线细框封面、居中章节眉标、暗绛红双线引号卡与票据落款",
+  "scenes": "读书笔记、电影短评、艺术展览、人文漫谈",
+  "schemaVersion": 2,
+  "density": "editorial",
+  "palette": {
+    "primary": "#7F3D45",
+    "primarySoft": "#FAF2F3",
+    "primaryBorder": "#E5C6CA",
+    "accent": "#9E5A62",
+    "accentSoft": "#FBF5F6",
+    "accentText": "#693038",
+    "title": "#231A1B",
+    "body": "#000000",
+    "muted": "#7F7274",
+    "divider": "#E8DCDE",
+    "surface": "#FDFBFB",
+    "surfaceAlt": "#F7F1F2",
+    "underlineCss": "border-bottom:1.5px solid #C99CA1;color:#693038;font-weight:600;"
+  },
+  "typography": {
+    "bodyFont": "-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif",
+    "headingFont": "'Noto Serif SC','Songti SC','STSong',Georgia,serif",
+    "monoFont": "'SF Mono',Consolas,Monaco,monospace",
+    "bodySize": 15,
+    "headingSize": 18.5,
+    "subHeadingSize": 15.5,
+    "lineHeight": 1.94,
+    "letterSpacing": 0.45,
+    "paragraphSpacing": 18,
+    "sectionPaddingX": 0,
+    "maxWidth": 677
+  },
+  "shape": {
+    "radius": 6,
+    "borderWidth": 1,
+    "borderColor": "#E5D1D4"
+  },
+  "defaults": {
+    "showCover": true,
+    "showHeaderImage": true,
+    "showFooterImage": true,
+    "showIntroQuote": true,
+    "showToc": true,
+    "showSignature": true,
+    "showImageCaption": true
+  },
+  "variants": {
+    "cover": "folio_frame",
+    "chapterHeading": "centered_quiet",
+    "subHeading": "underline",
+    "quoteCard": "corner_quote",
+    "conflictCallout": "badge_strip",
+    "blockquote": "boxed",
+    "list": "clean_dash",
+    "divider": "diamond_rule",
+    "signature": "receipt"
+  },
+  "updatedAt": "2026-12-30T06:17:32.660Z"
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240">
+  <rect width="900" height="240" fill="#F8F5EF"/>
+  <path d="M0 185 Q200 130 420 175 T900 148 L900 240 L0 240 Z" fill="#D8D2C6" opacity="0.6"/>
+  <path d="M0 205 Q280 165 560 198 T900 182 L900 240 L0 240 Z" fill="#9E978B" opacity="0.3"/>
+  <text x="450" y="98" text-anchor="middle" font-family="serif" font-size="20" font-weight="700" letter-spacing="5" fill="#2B2620">山高水长 · 下篇再叙</text>
+  <line x1="390" y1="120" x2="510" y2="120" stroke="#8C5E34" stroke-width="1.2"/>
+</svg>

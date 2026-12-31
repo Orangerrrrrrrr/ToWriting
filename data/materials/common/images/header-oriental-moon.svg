@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 383" width="900" height="383">
+  <rect width="900" height="383" fill="#F6F2EA"/>
+  <circle cx="710" cy="118" r="46" fill="#E3CFA9" opacity="0.72"/>
+  <circle cx="710" cy="118" r="58" fill="none" stroke="#C8A27A" stroke-width="0.8" opacity="0.5"/>
+  <path d="M0 310 Q180 220 360 278 T720 238 T900 270 L900 383 L0 383 Z" fill="#D9D3C7" opacity="0.65"/>
+  <path d="M0 335 Q220 265 440 310 T860 276 L900 290 L900 383 L0 383 Z" fill="#B7B0A4" opacity="0.45"/>
+  <path d="M0 358 Q260 315 540 340 T900 322 L900 383 L0 383 Z" fill="#6E6A63" opacity="0.22"/>
+  <line x1="62" y1="68" x2="140" y2="68" stroke="#8C5E34" stroke-width="1.5"/>
+  <text x="62" y="92" font-family="serif" font-size="12" letter-spacing="4" fill="#7E746B">NIGHT NOTES</text>
+</svg>

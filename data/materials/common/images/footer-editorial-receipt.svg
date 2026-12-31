@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240">
+  <rect x="16" y="18" width="868" height="204" rx="8" fill="#FFFFFF" stroke="#18181B" stroke-width="1.5"/>
+  <line x1="48" y1="68" x2="852" y2="68" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="48" y="50" font-family="monospace" font-size="12" font-weight="700" letter-spacing="3" fill="#18181B">READER RECEIPT</text>
+  <text x="852" y="50" text-anchor="end" font-family="monospace" font-size="12" fill="#0F766E">THANK YOU FOR READING</text>
+  <text x="450" y="128" text-anchor="middle" font-family="serif" font-size="22" font-weight="700" fill="#18181B">如果今天这篇有启发，欢迎留下一颗星</text>
+  <rect x="16" y="172" width="868" height="50" rx="0" fill="#F4F4F5"/>
+  <line x1="16" y1="172" x2="884" y2="172" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="450" y="203" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" letter-spacing="6" fill="#3F3F46">点赞 · 在看 · 转发</text>
+</svg>

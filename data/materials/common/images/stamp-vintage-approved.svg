@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" width="110" height="110">
+  <g transform="rotate(-12 55 55)">
+    <circle cx="55" cy="55" r="44" fill="none" stroke="#9E2A2B" stroke-width="2.5"/>
+    <circle cx="55" cy="55" r="36" fill="none" stroke="#9E2A2B" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="55" y="42" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" letter-spacing="1.5" fill="#9E2A2B">CERTIFIED</text>
+    <text x="55" y="64" text-anchor="middle" font-family="serif" font-size="22" font-weight="700" fill="#9E2A2B">已阅</text>
+    <text x="55" y="79" text-anchor="middle" font-family="monospace" font-size="9" fill="#9E2A2B">2026</text>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+node_modules/
+dist/
+release/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
+# 桌面端运行缓存与本机快捷方式（含本机绝对路径，严禁入 Git）
+.cache/
+ToWriting.lnk
+
+# 早期品牌设计过程草稿（本机保留，不纳入开源仓库）
+assets/brand-concepts-*.png
+assets/logo-concept-*.svg
+assets/ToWriting-v2-preview.png
+assets/ToWriting-v3-preview.png
+assets/ToWriting-v4-preview.png
+assets/generate_icon.py
+
+# 本地运行时数据与密钥（默认全拦，仅白名单放行官方主题、字体与内置素材）
+data/*
+data/articles/
+**/backups/
+data/.runtime.json
+data/config.local.json
+data/config.json
+data/config*.local.json
+
+# 白名单放行官方内置静态资产
+!data/themes/
+!data/fonts/
+!data/materials/
+data/materials/*
+!data/materials/common/
+!data/materials/kepu-plain/
+!data/materials/yetan-ink/

@@ -1,0 +1,63 @@
+{
+  "id": "duihua-qa",
+  "name": "问答 · 对谈",
+  "englishName": "Dialogue Notes",
+  "description": "深靛与暖铜专栏风，色块封面、胶囊章号、双层语义卡片，适合访谈与观点碰撞",
+  "scenes": "问答对话、访谈纪要、观点碰撞、播客文稿",
+  "schemaVersion": 2,
+  "density": "editorial",
+  "palette": {
+    "primary": "#334155",
+    "primarySoft": "#F1F5F9",
+    "primaryBorder": "#CBD5E1",
+    "accent": "#B45309",
+    "accentSoft": "#FFF7ED",
+    "accentText": "#92400E",
+    "title": "#0F172A",
+    "body": "#000000",
+    "muted": "#64748B",
+    "divider": "#E2E8F0",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F8FAFC",
+    "underlineCss": "border-bottom:2px solid #D97706;color:#0F172A;font-weight:600;"
+  },
+  "typography": {
+    "bodyFont": "-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif",
+    "headingFont": "-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif",
+    "monoFont": "'SF Mono',Consolas,Monaco,monospace",
+    "bodySize": 15,
+    "headingSize": 17.5,
+    "subHeadingSize": 15,
+    "lineHeight": 1.86,
+    "letterSpacing": 0.35,
+    "paragraphSpacing": 16,
+    "sectionPaddingX": 0,
+    "maxWidth": 677
+  },
+  "shape": {
+    "radius": 8,
+    "borderWidth": 1,
+    "borderColor": "#CBD5E1"
+  },
+  "defaults": {
+    "showCover": true,
+    "showHeaderImage": true,
+    "showFooterImage": true,
+    "showIntroQuote": true,
+    "showToc": true,
+    "showSignature": true,
+    "showImageCaption": true
+  },
+  "variants": {
+    "cover": "card",
+    "chapterHeading": "pill_badge",
+    "subHeading": "left_bar",
+    "quoteCard": "editorial_tinted",
+    "conflictCallout": "badge_strip",
+    "blockquote": "boxed",
+    "list": "number_pill",
+    "divider": "hairline",
+    "signature": "card"
+  },
+  "updatedAt": "2026-12-30T06:17:32.652Z"
+}

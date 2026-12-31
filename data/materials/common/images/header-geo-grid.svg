@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 383" width="900" height="383">
+  <defs>
+    <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#94A3B8" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="383" fill="#F8FAFC"/>
+  <rect width="900" height="383" fill="url(#g)"/>
+  <rect x="28" y="28" width="844" height="327" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+  <path d="M28 50 h16 M28 28 v16 M872 50 h-16 M872 28 v16 M28 333 h16 M28 355 v-16 M872 333 h-16 M872 355 v-16" stroke="#0F766E" stroke-width="2"/>
+  <rect x="48" y="48" width="86" height="22" rx="11" fill="#0F766E"/>
+  <text x="91" y="63" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#FFFFFF">TECH NOTE</text>
+  <text x="852" y="63" text-anchor="end" font-family="monospace" font-size="11" fill="#64748B">01 / 04</text>
+  <line x1="48" y1="334" x2="852" y2="334" stroke="#E2E8F0" stroke-width="1"/>
+</svg>

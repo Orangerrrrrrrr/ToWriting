@@ -1,0 +1,64 @@
+{
+  "id": "kepu-plain",
+  "name": "科普 · 素笺",
+  "englishName": "Clear Explainer",
+  "description": "冷青科学期刊风，顶色条封面、清晰分栏章号、浅底金句卡与要点冲突框，开箱即成刊",
+  "scenes": "知识科普、原理拆解、事实核查、结构化笔记",
+  "schemaVersion": 2,
+  "density": "editorial",
+  "isDefault": true,
+  "palette": {
+    "primary": "#0F766E",
+    "primarySoft": "#F0FDFA",
+    "primaryBorder": "#99F6E4",
+    "accent": "#0E7490",
+    "accentSoft": "#ECFEFF",
+    "accentText": "#155E75",
+    "title": "#111827",
+    "body": "#000000",
+    "muted": "#64748B",
+    "divider": "#DCE6E5",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F4F8F8",
+    "underlineCss": "border-bottom:2px solid #5EEAD4;color:#0F766E;font-weight:600;"
+  },
+  "typography": {
+    "bodyFont": "-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif",
+    "headingFont": "-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif",
+    "monoFont": "'SF Mono',Consolas,Monaco,monospace",
+    "bodySize": 15,
+    "headingSize": 18,
+    "subHeadingSize": 15.5,
+    "lineHeight": 1.88,
+    "letterSpacing": 0.4,
+    "paragraphSpacing": 18,
+    "sectionPaddingX": 0,
+    "maxWidth": 677
+  },
+  "shape": {
+    "radius": 8,
+    "borderWidth": 1,
+    "borderColor": "#CFE2E0"
+  },
+  "defaults": {
+    "showCover": true,
+    "showHeaderImage": true,
+    "showFooterImage": true,
+    "showIntroQuote": true,
+    "showToc": true,
+    "showSignature": true,
+    "showImageCaption": true
+  },
+  "variants": {
+    "cover": "editorial_bar",
+    "chapterHeading": "editorial_index",
+    "subHeading": "left_bar",
+    "quoteCard": "editorial_tinted",
+    "conflictCallout": "badge_strip",
+    "blockquote": "left_line",
+    "list": "number_pill",
+    "divider": "diamond_rule",
+    "signature": "minimal_line"
+  },
+  "updatedAt": "2026-12-30T06:17:32.639Z"
+}
