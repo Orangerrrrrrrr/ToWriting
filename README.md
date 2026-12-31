@@ -4,6 +4,7 @@
   <p><strong>公众号智能诊断与确定性合规排版工作台</strong></p>
   <p>API Key + MCP 双通道 · 语病硬隔离 · 纯 <code>&lt;section&gt;</code> 内联编译 · 本地优先</p>
   <p>
+    <a href="https://github.com/Orangerrrrrrrr/ToWriting/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Orangerrrrrrrr/ToWriting/actions/workflows/ci.yml/badge.svg" /></a>
     <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-2D6E56.svg" /></a>
     <img alt="Node" src="https://img.shields.io/badge/Node-%3E%3D20.0.0-18181B.svg" />
     <img alt="Platform" src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-52525B.svg" />
@@ -111,6 +112,26 @@ ToWriting 采用务实的默认策略：
 
 ---
 
+## 项目结构
+
+```text
+ToWriting/
+├── packages/
+│   ├── core/        # 零依赖核心：确定性编译、14 项微信校验、锚点消歧、主题 Schema、清洗器
+│   ├── server/      # 本地 HTTP API（127.0.0.1）、SSE 热刷新、多协议 AI 网关
+│   ├── mcp/         # 7 工具 stdio MCP Server（在线 SSE / 离线直写）
+│   └── web/         # React 19 + CodeMirror 6 三栏工作台 UI
+├── data/
+│   ├── themes/      # 6 套原创默认 JSON 主题
+│   ├── materials/   # 官方内置通用视觉素材（common / kepu-plain / yetan-ink）
+│   └── fonts/       # 海报工坊本地字体（仅 Canvas 导出时加载）
+├── packaging/       # Windows 原生启动器与安装/卸载脚本
+├── scripts/         # 便携包打包脚本（pack-portable.ps1）
+└── docs/            # 开发日志与实测报告
+```
+
+---
+
 ## 常用命令
 
 ```bash
@@ -125,6 +146,7 @@ npm run mcp     # 独立启动 stdio MCP Server
 ## 反馈与致谢
 
 - Bug 反馈与功能建议：[GitHub Issues](https://github.com/Orangerrrrrrrr/ToWriting/issues)
+- 参与贡献：[CONTRIBUTING.md](CONTRIBUTING.md) · 更新日志：[CHANGELOG.md](CHANGELOG.md) · 安全说明：[SECURITY.md](SECURITY.md)
 - 第三方组件、素材与内置字体声明：[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
 - 开源协议：[MIT License](LICENSE)
 - 开发日志与架构说明：[ARCHITECTURE.md](ARCHITECTURE.md) · [docs/ToWriting_开发日志与实测报告.md](docs/ToWriting_开发日志与实测报告.md)

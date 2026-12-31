@@ -1,0 +1,23 @@
+name: 功能建议
+description: 提出新主题、新排版组件或体验改进想法
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你遇到了什么创作或排版痛点？
+      placeholder: 描述你在使用中的具体场景...
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你希望怎么解决？
+      placeholder: 描述理想交互或功能行为...
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 参考案例或补充说明（可选）
